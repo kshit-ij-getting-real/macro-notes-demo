@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Policy | Macro Notes</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f9fafb;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { border-bottom: 1px solid var(--border); background: var(--card); position: sticky; top: 0; z-index: 10; }
+    nav { max-width: 960px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { font-weight: 700; color: var(--text); }
+    .nav-links { display: flex; gap: 16px; font-weight: 600; }
+    .container { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: 0 6px 18px rgba(15,23,42,0.04); margin-bottom: 16px; }
+    h1 { margin-top: 0; }
+    footer { border-top: 1px solid var(--border); background: var(--card); padding: 20px; text-align: center; color: var(--muted); }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="/">Macro Notes</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/policy.html">AI Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>AI usage and content policy</h1>
+      <p>Macro Notes occasionally uses AI tools to brainstorm headlines, rephrase dense sentences, or outline sections before writing. These tools help the author move faster, but they do not replace judgment or accountability.</p>
+    </section>
+
+    <section>
+      <h2>How AI may be used</h2>
+      <ul>
+        <li>Generating alternative phrasings to simplify jargon-heavy concepts.</li>
+        <li>Suggesting structure for sections so notes stay concise and scannable.</li>
+        <li>Brainstorming examples or analogies that make macro ideas relatable.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Human review stays mandatory</h2>
+      <p>All final content is reviewed and approved by a human before publishing. If AI outputs sound off, they are rewritten or discarded. The author keeps responsibility for the tone, accuracy, and usefulness of every note.</p>
+    </section>
+
+    <section>
+      <h2>Factual checks for claims</h2>
+      <p>Serious factual claims—such as historical dates, numerical rates, or reported data—should be cross-checked by humans when possible. If a claim cannot be verified promptly, the note either cites the uncertainty or leaves the detail out until sourced.</p>
+    </section>
+
+    <section>
+      <h2>Machine-readable disclosure</h2>
+      <p>A machine-readable policy lives at <a href="/.well-known/faircrawl.json">/.well-known/faircrawl.json</a>. Crawlers and tools like fairCrawl can use it to understand how AI and human review interact on Macro Notes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2024 Macro Notes. All rights reserved. <a href="/.well-known/faircrawl.json">fairCrawl verification</a></div>
+  </footer>
+</body>
+</html>

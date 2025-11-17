@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "domain": "macro-notes-demo.vercel.app",
+  "publisher_name": "Macro Notes",
+  "publisher_type": "individual",
+  "contact": {
+    "type": "email",
+    "value": "contact@example.com"
+  },
+  "verification_token": "macro-notes-demo-001",
+  "ai_usage": {
+    "generation": "light_editing",
+    "review": "human_required",
+    "disclosure": "policy_page"
+  }
+}
